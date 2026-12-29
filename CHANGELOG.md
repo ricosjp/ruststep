@@ -14,6 +14,10 @@ In addition to original Keep-a-Changelog, we use following rules:
 
 ## 0.5.0 - 2026-12-29
 
+### Changed
+
+- Raise the minimum supported Rust version (MSRV) from 1.75.0 to 1.88.0 for all four crates.
+
 ### Fixed
 
 - Fixes to support parsing of ISO13399 database plib. https://github.com/ricosjp/ruststep/pull/251

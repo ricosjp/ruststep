@@ -2,7 +2,7 @@
 name = "ruststep"
 version = "0.4.0"
 edition = "2021"
-rust-version = "1.75.0"
+rust-version = "1.88.0"
 
 description   = "A STEP toolkit for Rust"
 documentation = "https://ricosjp.github.io/ruststep/ruststep/index.html"
