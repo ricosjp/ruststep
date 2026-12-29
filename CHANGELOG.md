@@ -14,6 +14,8 @@ In addition to original Keep-a-Changelog, we use following rules:
 
 ## 0.5.0 - 2026-12-29
 
+Only `ruststep` moves to 0.5.0. `ruststep-derive`, `espr`, and `espr-derive` remain at 0.4.0.
+
 ### Changed
 
 - Raise the minimum supported Rust version (MSRV) from 1.75.0 to 1.88.0 for all four crates.
