@@ -12,7 +12,7 @@ In addition to original Keep-a-Changelog, we use following rules:
   - This will be checked by GitHub Actions
 - Each Pull Request MAY correspond to one or more lines in this file
 
-## Unreleased
+## 0.5.0 - 2026-12-29
 
 ### Fixed
 
