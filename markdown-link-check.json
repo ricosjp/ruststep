@@ -2,6 +2,9 @@
   "ignorePatterns": [
     {
       "pattern": "^http://www.steptools.com/stds/"
+    },
+    {
+      "pattern": "^https://www\\.iso\\.org/standard/"
     }
   ],
   "httpHeaders": [
